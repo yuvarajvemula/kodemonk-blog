@@ -1,11 +1,11 @@
 import About from '@/components/pages/about';
 
 export const metadata = {
-    title: 'About | KodeMonk | Yuvaraj V',
-    description: 'Freelancer | Lead Software Engineer | Blogger | Linux Fan Boy',
-    date: new Date(),
-    path: '/about',
-    image: '',
+    title: 'About',
+    description: 'Learn more about Yuvaraj V, software engineer and writer.',
+    alternates: {
+        canonical: '/about',
+    },
 };
 
 export default About;

@@ -16,10 +16,10 @@ export const sharePost = async (options = {}) => {
     await ployFillShareAPI();
 
     const defaultOptions = {
-        title: document.title || 'KodeMonk',
+        title: document.title || 'yuvaraj.dev blog',
         text: '',
         url: window?.location.href,
-        hashtags: ['kodemonk'],
+        hashtags: ['yuvarajdev'],
     };
 
     return navigator.share({ ...defaultOptions, ...options })

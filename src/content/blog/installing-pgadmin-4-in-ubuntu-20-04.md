@@ -37,7 +37,7 @@ We can open it by clicking on the app icon and pgAdmin will ask us to set master
 After setting master password you can enter your database username and password to connect to the database server.
 
 While installing PostgreSQL it will automatically created user with name *postrges* without any password.
-(You can see [how to install PostgreSQL in ubuntu 20.04](https://kodemonk.dev/blog/installing-postgresql-on-ubuntu-20-04) here.. )
+(You can see [how to install PostgreSQL in ubuntu 20.04](https://blog.yuvaraj.dev/blog/installing-postgressql-in-ubuntu-20.04) here.. )
 
 Now we can set password for that user as well as to the user in database server.
 

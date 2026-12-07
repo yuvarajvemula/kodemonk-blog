@@ -60,4 +60,4 @@ You can use localForage in your next angular project through this npm [@ngx-pwa/
 You can also try this new shiny KV Storage using [kv-storage-polyfill](https://github.com/GoogleChromeLabs/kv-storage-polyfill) by [GoogleChromeLabs](https://github.com/GoogleChromeLabs)
 
 
-Originally published on [dev.to](https://dev.to/shivarajnaidu/a-new-async-key-value-local-storage-for-web-jb)
+Originally published on [dev.to](https://dev.to/yuvarajvemula/a-new-async-key-value-local-storage-for-web-jb)

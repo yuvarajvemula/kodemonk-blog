@@ -1,7 +1,7 @@
 import { getAllPosts } from '@/services/blog';
 import { MetadataRoute } from 'next'
 
-const domainName = 'https://kodemonk.dev';
+const domainName = 'https://blog.yuvaraj.dev';
 
 const posts = getAllPosts();
 

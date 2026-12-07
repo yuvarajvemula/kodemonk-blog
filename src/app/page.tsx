@@ -22,7 +22,7 @@ function getHomePageData() {
 export default function Page() {
     const posts = getHomePageData();
     return (
-        <AppShell isHome>
+        <AppShell>
             <Home posts={posts} />
         </AppShell>
     )

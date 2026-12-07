@@ -1,4 +1,55 @@
-.aboutMePage :gloabl(.about-me-content) {
-    font-size: 1.16rem;
+.about {
+    padding: 64px 24px 24px;
+}
+
+.content {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.avatar {
+    display: block;
+    width: 112px;
+    height: 112px;
+    margin-bottom: 32px;
+    border-radius: 50%;
+}
+
+.content h1 {
+    margin: 0 0 22px;
+    font-size: clamp(38px, 7vw, 52px);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+}
+
+.content p {
+    color: var(--slate);
+    font-size: 18px;
     line-height: 1.7;
+}
+
+.socialLinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    margin-top: 28px;
+}
+
+.socialLinks a {
+    color: var(--moss);
+    text-decoration: none;
+}
+
+.socialLinks a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .about {
+        padding-top: 40px;
+    }
+
+    .content p {
+        font-size: 17px;
+    }
 }

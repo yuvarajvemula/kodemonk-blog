@@ -62,24 +62,21 @@ const BlogPost: React.FC<Props> = ({ slug, content, frontmatter, timeToRead }) =
 
   return (
     <main className={styles.blogPost}>
-      <article className="container">
-        <header className="py-3">
-          <section className="px-md-5">
-            <h1>{frontmatter.title}</h1>
-            <p>
-              <span className="post-card-byline-date">
-                <time dateTime={datetime}>{displayDatetime}</time>{' '}
-                <span className="bull">&bull;</span> {timeToRead}
-              </span>
-              <button onClick={share} className="btn shadow-none align-baseline mx-1 btn-link">
-                <i className="bi bi-share-fill"></i>
-              </button>
-            </p>
-          </section>
+      <article className={styles.article}>
+        <header className={styles.articleHeader}>
+          <h1>{frontmatter.title}</h1>
+          <p>
+            <time dateTime={datetime}>{displayDatetime}</time>
+            <span aria-hidden="true"> · </span>
+            {timeToRead}
+            <button onClick={share} className={styles.shareButton} aria-label="Share this post">
+              <i className="bi bi-share-fill"></i>
+            </button>
+          </p>
           <FeaturedImage frontmatter={frontmatter} />
         </header>
 
-        <section dangerouslySetInnerHTML={{ __html: content }}>
+        <section className={styles.content} dangerouslySetInnerHTML={{ __html: content }}>
         </section>
 
       </article>

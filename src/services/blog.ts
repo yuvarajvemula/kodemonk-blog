@@ -56,19 +56,20 @@ export async function processBlogContentWithRemark(markdown = '') {
 }
 
 export async function generateMetaDataForBlogPost(post: Post) {
-  const openGraphImage = { images: [post.frontmatter.featuredImage] }
+  const featuredImage = post.frontmatter.featuredImage.replace('../', '/assets/blog/');
+  const openGraphImage = { images: [featuredImage] }
 
   const metadata: Metadata = {
       title: post.frontmatter.title,
       // description: post.frontmatter.date,
-      metadataBase: new URL('https://kodemonk.com'),
+      metadataBase: new URL('https://blog.yuvaraj.dev'),
       alternates: {
           canonical: `/blog/${post.slug}`,
       },
       openGraph: {
           title: post.frontmatter.title,
-          siteName: 'KodeMonk',
-          url: `https://kodemonk.com/blog/${post.slug}`,
+          siteName: 'yuvaraj.dev',
+          url: `https://blog.yuvaraj.dev/blog/${post.slug}`,
           type: 'article',
           ...openGraphImage,
           publishedTime: String(post.frontmatter.date),

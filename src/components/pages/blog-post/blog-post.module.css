@@ -1,17 +1,102 @@
 .blogPost header h1 {
-    font-size: 2rem;
+    margin: 0;
+    font-size: clamp(38px, 7vw, 52px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.035em;
 }
 
 .blogPost :global(.featured-image.native-image) {
+    display: block;
+    max-width: 100%;
     max-height: 500px;
+    height: auto !important;
+    margin: 36px auto 0;
+    border-radius: 8px;
 }
 
 .blogPost :global(.blog-post-featured-image) {
     max-height: 70vh;
 }
 
-@media only screen and (min-width: 500px) {
-    .blogPost header h1 {
-        font-size: 4rem;
+.article {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 56px 24px 24px;
+}
+
+.articleHeader > p {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin: 18px 0 0;
+    color: var(--slate);
+    font-family: var(--font-mono);
+    font-size: 13px;
+}
+
+.shareButton {
+    margin-left: 8px;
+    padding: 4px 8px;
+    border: 0;
+    background: transparent;
+    color: var(--moss);
+    cursor: pointer;
+}
+
+.content {
+    max-width: 720px;
+    margin: 48px auto 0;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.content h2,
+.content h3 {
+    margin-top: 1.8em;
+    color: var(--ink);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+}
+
+.content h2 {
+    font-size: 30px;
+}
+
+.content h3 {
+    font-size: 24px;
+}
+
+.content a {
+    color: var(--moss);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.content pre {
+    overflow-x: auto;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.content img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .article {
+        padding-top: 38px;
+    }
+
+    .content {
+        margin-top: 36px;
+        font-size: 17px;
+    }
+
+    .content h2 {
+        font-size: 26px;
     }
 }

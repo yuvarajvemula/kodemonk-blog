@@ -1,24 +1,62 @@
-.topNav {
-    background-size: cover;
-    background-color: var(--app-topnav-bg);
+.header {
+    padding: 28px 24px;
 }
 
-.topNav :global(.nav-link)  {
-    opacity: .8;
-    transition: opacity 0.35s ease-in-out;
+.inner {
+    max-width: 880px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
 }
 
-.topNav :global(.nav-link):hover {
-    opacity: 1;
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
 }
 
-.heroBanner {
-    max-height: 340px;
-    min-height: 200px
+.brand img {
+    display: block;
+    width: 204px;
+    height: 40px;
 }
 
-.heroBanner h2 {
-    font-weight: lighter;
-    font-size: 1.1rem;
-    color: wheat;
+.badge {
+    border: 1px solid #D5D8D0;
+    border-radius: 999px;
+    padding: 3px 10px;
+    color: var(--slate);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.navigation {
+    display: flex;
+    gap: 28px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.navigation a {
+    text-decoration: none;
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 20px 24px;
+    }
+
+    .inner {
+        gap: 14px;
+    }
+
+    .navigation {
+        gap: 20px;
+    }
 }

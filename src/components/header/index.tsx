@@ -1,43 +1,19 @@
+import Image from 'next/image';
 import Link from 'next/link';
-import bgImage from './hm-heder-bg.jpg';
-
 import styles from './header.module.css';
 
-const Header: React.FC<{isHome: boolean}> = ({ isHome }) => {
-  // console.log(isHome);
+const Header = () => {
   return (
-    <header className={`container-fluid ${styles.topNav} py-2`} style={{ ...(isHome && {backgroundImage: `url(${bgImage})`}) }}>
-      <div className="container">
-        {/* Navbar */}
-        <section className="row">
-          <nav className="col-12 col-md-6">
-            <div className="d-flex">
-              <Link className="nav-link p-3 text-white" href="/">KodeMonk</Link>
-              <Link className="nav-link p-3 text-white" href="/">Home</Link>
-              <Link className="nav-link p-3 text-white" href="/about">About</Link>
-            </div>
-          </nav>
-          <section className="col-12 col-md-6">
-          </section>
-        </section>
-
-        {/* Hero banner */}
-        {
-          isHome && (
-            <section className="row">
-              <div className="col-12">
-                <div className="py-0 py-md-5">
-                  <div className={`${styles.heroBanner} py-lg-4 d-flex flex-column justify-content-center text-center text-white`}>
-                    <div className="py-5">
-                      <h1>KodeMonk</h1>
-                      <h2>My place on internet</h2>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-          )
-        }
+    <header className={styles.header}>
+      <div className={styles.inner}>
+        <Link className={styles.brand} href="/" aria-label="yuvaraj.dev blog home">
+          <Image src="/brand/lockup.svg" width={204} height={40} alt="yuvaraj.dev" unoptimized priority />
+          <span className={styles.badge}>blog</span>
+        </Link>
+        <nav className={styles.navigation} aria-label="Main navigation">
+          <Link href="/">Home</Link>
+          <Link href="/about">About</Link>
+        </nav>
       </div>
     </header>
   )

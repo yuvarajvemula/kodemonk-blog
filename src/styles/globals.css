@@ -1,27 +1,49 @@
 
 :root {
-  --bs-font-sans-serif: 'Noto Sans';
-  /* header */
-  --app-topnav-bg: black;
-  --app-footer-bg: black;
+  --paper: #FAFAF7;
+  --ink: #16181D;
+  --moss: #0B6E4F;
+  --prompt: #4ADE9A;
+  --slate: #5B616B;
+  --line: #E3E5DF;
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --bs-font-sans-serif: var(--font-sans);
 }
 
-html, body, #__next {
-  height: 100%;
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
 }
 
 main {
   flex: 1;
 }
 
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: var(--moss);
+}
+
 .cursor-pointer {
   cursor: pointer;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+::selection {
+  background: var(--prompt);
+  color: var(--ink);
 }
